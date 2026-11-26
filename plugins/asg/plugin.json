@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "asg",
+  "version": "1.0.0",
+  "description": "Trace symbols, calls and dependencies in JavaScript, Python, C# and Nim.",
+  "author": {
+    "name": "cheeseonamonkey"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ASG",
+        "shortDescription": "Source relationship analysis",
+        "longDescription": "Trace symbols, calls and dependencies in JavaScript, Python, C# and Nim.",
+        "developerName": "cheeseonamonkey",
+        "category": "Productivity"
+      }
+    }
+  }
+}

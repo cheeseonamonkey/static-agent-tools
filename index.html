@@ -3,22 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kaggle Companion</title>
+<title>Static Agent Tools</title>
 <style>
-:root{color-scheme:light dark;font:16px/1.6 system-ui,sans-serif}body{max-width:42rem;margin:3rem auto;padding:0 1.25rem}header{display:flex;align-items:center;gap:1rem}img{width:3rem;height:3rem}h1{font-size:1.9rem}code{overflow-wrap:anywhere}button{font:inherit;padding:.35rem .7rem;cursor:pointer}a{color:inherit;text-decoration-color:#20beff;text-underline-offset:3px}aside{border-left:3px solid #20beff;padding-left:1rem}footer{margin-top:2rem;font-size:.875rem}
+:root{color-scheme:light dark;font:16px/1.6 system-ui,sans-serif}body{max-width:44rem;margin:3rem auto;padding:0 1.25rem}h1{font-size:2rem}section{border-top:1px solid #8885;padding:1rem 0}h2{font-size:1.15rem;margin:0}p{margin:.4rem 0}a{color:inherit;text-underline-offset:3px}small{opacity:.75}
 </style>
 </head>
 <body>
-<header><img src="assets/logo.svg" alt=""><h1>Kaggle Companion</h1></header>
-<p>Connect to Kaggle's official remote MCP server. No additional server or credentials are hosted here.</p>
-<h2>Connect</h2>
-<p>In <a href="https://chatgpt.com/plugins">ChatGPT Plugins</a> on an eligible web account, choose Add custom MCP server and enter:</p>
-<p><code id="endpoint">https://www.kaggle.com/mcp</code> <button id="copy" type="button">Copy</button></p>
-<p>Transport: Streamable HTTP. Complete the provider's authentication flow. If your client supports bearer tokens, generate one in <a href="https://www.kaggle.com/settings">Kaggle settings</a> and configure it securely in the client. Never enter it on this page.</p>
-<p><a href="https://github.com/cheeseonamonkey/kaggle-companion/releases/latest">Download plugin ZIP</a> · <a href="https://github.com/cheeseonamonkey/kaggle-companion">Source</a></p>
-<aside><strong>Compatibility:</strong> ChatGPT may label imported MCP plugins desktop-only, including remote servers. Custom MCP registration is restricted by plan and currently documented as web-only. Native Android operation is unverified. See <a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt">availability</a>.</aside>
-<footer>Unofficial community integration.</footer>
-<script>
-document.getElementById('copy').addEventListener('click',async()=>{const button=document.getElementById('copy');try{await navigator.clipboard.writeText(document.getElementById('endpoint').textContent);button.textContent='Copied'}catch{button.textContent='Select URL to copy'}});
-</script>
-</body></html>
+<h1>Static Agent Tools</h1>
+<p>Small, portable agent skills. No MCP server or credentials.</p>
+<section><h2>Heavy Reasoning</h2><p>Adaptive deeper analysis, alternative approaches, sequential refinement and verification. No settings.</p><a href="https://github.com/cheeseonamonkey/static-agent-tools/releases/latest/download/heavy-reasoning.zip">Download ZIP</a></section>
+<section><h2>ASG</h2><p>Trace symbols, calls and source relationships in JavaScript, Python, C# and Nim.</p><a href="https://github.com/cheeseonamonkey/static-agent-tools/releases/latest/download/asg.zip">Download ZIP</a></section>
+<section><h2>Code Cleanup</h2><p>Refactor, abstract, consolidate and simplify. Optional structural analysis script.</p><a href="https://github.com/cheeseonamonkey/static-agent-tools/releases/latest/download/code-cleanup.zip">Download ZIP</a></section>
+<p><a href="https://github.com/cheeseonamonkey/static-agent-tools">Source repository</a></p>
+<small>Import each ZIP as a plugin in a supported client. Mobile availability depends on ChatGPT; optional scripts require a supported runtime.</small>
+</body>
+</html>

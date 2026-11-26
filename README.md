@@ -1,23 +1,27 @@
-# Kaggle Companion
+# Static Agent Tools
 
-A thin plugin configuration for [Kaggle's official MCP server](https://www.kaggle.com/mcp). No duplicated Kaggle API implementation, relay, or hosted credentials.
+Small, portable, skills-only plugins. No MCP server, API credentials, persistent backend, or mandatory local runtime.
 
-- [Installation and compatibility](https://cheeseonamonkey.github.io/kaggle-companion/)
-- MCP transport: Streamable HTTP
-- Endpoint: `https://www.kaggle.com/mcp`
+| Plugin | Purpose |
+| --- | --- |
+| Heavy Reasoning | Adapt analytical effort to complexity; compare meaningful alternatives, refine, verify. No parameters. |
+| ASG | Reason about source relationships, symbols, calls and dependencies. |
+| Code Cleanup | Reuse, consolidate, simplify and refactor existing code. |
 
-## Setup
+Download the independent ZIPs from [the GitHub Pages catalog](https://cheeseonamonkey.github.io/static-agent-tools/) or the latest release. Import a ZIP into a supported plugin client.
 
-On an eligible ChatGPT web account, open Plugins → Add custom MCP server and enter the endpoint. Complete provider authentication if prompted. A client supporting bearer authentication may instead configure a token from [Kaggle settings](https://www.kaggle.com/settings) in its secure credential store. Do not commit or paste tokens into chat.
+ASG and Code Cleanup support JavaScript, Python, C# and Nim. Their optional shared script uses Tree-sitter to extract syntactic relationships and structural duplicate candidates; it is not a full semantic resolver. Both work as instructions without executing the script.
 
-For ZIP-based plugin clients, download the plugin archive from Releases.
+Heavy Reasoning is a skill, not a model setting, inference harness, or guaranteed increase in internal reasoning tokens. ChatGPT plugin import, invocation and code execution remain subject to host support.
 
-## Compatibility
+## Build and verify
 
-GitHub Pages serves only this installation guide. Kaggle runs the MCP server itself. ChatGPT currently documents imported MCP plugins as potentially desktop-only, even for remote HTTPS servers, and direct custom MCP registration as web-only with account/plan restrictions. Hosting the files here does not change those restrictions.
+```sh
+python3 build.py
+python3 -m pip install tree-sitter-language-pack==0.13.0
+python3 -m unittest discover -s tests -v
+```
 
-The unauthenticated browser CORS preflight to Kaggle's MCP endpoint returned HTTP 405 (POST only), so a static in-browser MCP client is not implemented. No authenticated connection or native Android invocation has been verified.
+The build bundles the same canonical analysis script into both relevant ZIPs. No separate copies are maintained.
 
-[ChatGPT custom MCP availability](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt) · [Desktop-only import behavior](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github)
-
-Unofficial community integration; not affiliated with Kaggle or OpenAI.
+The original Kaggle Companion remains available in repository history and its original release.

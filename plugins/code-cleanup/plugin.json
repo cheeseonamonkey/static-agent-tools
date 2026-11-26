@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "code-cleanup",
+  "version": "1.0.0",
+  "description": "Consolidate responsibilities and reduce complexity while preserving behavior.",
+  "author": {
+    "name": "cheeseonamonkey"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Code Cleanup",
+        "shortDescription": "Simplify and refactor code",
+        "longDescription": "Consolidate responsibilities and reduce complexity while preserving behavior.",
+        "developerName": "cheeseonamonkey",
+        "category": "Productivity"
+      }
+    }
+  }
+}

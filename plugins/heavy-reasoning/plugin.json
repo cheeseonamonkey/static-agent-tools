@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "heavy-reasoning",
+  "version": "1.0.0",
+  "description": "Consider alternatives, refine the strongest approach and verify conclusions.",
+  "author": {
+    "name": "cheeseonamonkey"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Heavy Reasoning",
+        "shortDescription": "Adaptive deep analysis",
+        "longDescription": "Consider alternatives, refine the strongest approach and verify conclusions.",
+        "developerName": "cheeseonamonkey",
+        "category": "Productivity"
+      }
+    }
+  }
+}
